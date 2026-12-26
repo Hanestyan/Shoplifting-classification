@@ -40,8 +40,9 @@ instalasi di komputermu.
 
 ## Dataset & model
 
-Dataset dan model hasil training **tidak ikut repo ini**. Untuk menjalankan
-training dan prediksi, siapkan struktur berikut di dalam folder repo:
+Dataset : https://www.kaggle.com/datasets/webadvisor/real-time-anomaly-detection-in-cctv-surveillance
+
+Untuk model tidak diupload disini dikarenakan size nya cukup berat, namun dibawah ini adalah struktur dan model yang digunakan
 
 ```text
 dataset/kmipn/cctv/
