@@ -1,4 +1,4 @@
-# Shoplifting Detection
+# Shoplifting Classification
 
 Klasifikasi gambar CCTV untuk membedakan aktivitas **normal** dan
 **shoplifting**, menggunakan MobileNetV2 (transfer learning) dengan
@@ -7,7 +7,7 @@ TensorFlow/Keras dan OpenCV.
 ## Struktur folder
 
 ```text
-Shoplifting-detection/
+Shoplifting-classification/
   training.py                  training model, output ke models/
   testAI.py                    prediksi 1 gambar dengan model hasil training
   verifdata.py                 cek jumlah gambar per kategori di dataset
