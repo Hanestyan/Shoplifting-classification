@@ -1,5 +1,12 @@
 # Virtual Environments & System
 .venv/
 sklearn-env/
+env/
 .env
 __pycache__/
+*.py[cod]
+
+# Dataset, model hasil training, dan installer tidak ikut Git
+dataset/
+models/
+*.exe

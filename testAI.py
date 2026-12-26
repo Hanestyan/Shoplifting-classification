@@ -1,5 +1,5 @@
 from pathlib import Path
-ROOT = Path(__file__).resolve().parent.parent.parent
+ROOT = Path(__file__).resolve().parent
 import tensorflow as tf
 import cv2
 import numpy as np
@@ -22,4 +22,4 @@ def guess(image_path):
     else:
         print(f"Hasil: NORMAL ({(1-hasil[0][0])*100:.2f}%)")
 
-guess(str(ROOT / 'assets' / 'samples' / 'Normal_Videos_924_x264_106910.png'))
+guess(str(ROOT / 'assets' / 'samples' / 'shoplift.jpg'))
