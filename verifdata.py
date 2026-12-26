@@ -1,7 +1,9 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent.parent
 import os
 
 # Sesuaikan dengan path folder hasil ekstrakmu
-base_path = r'C:\Users\Hanestyan\Documents\computer vision\dataset\kmipn\cctv\Train' 
+base_path = str(ROOT / 'dataset' / 'kmipn' / 'cctv' / 'Train') 
 categories = ['NormalVideos', 'Shoplifting']
 
 for cat in categories:

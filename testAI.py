@@ -1,9 +1,11 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent.parent
 import tensorflow as tf
 import cv2
 import numpy as np
 
 # 1. Load model yang tadi sudah jadi
-model = tf.keras.models.load_model('sentravision pre build.h5')
+model = tf.keras.models.load_model(str(ROOT / 'models' / 'sentravision pre build.h5'))
 
 def guess(image_path):
     # 2. Preprocessing (Samakan dengan pas training)
@@ -20,4 +22,4 @@ def guess(image_path):
     else:
         print(f"Hasil: NORMAL ({(1-hasil[0][0])*100:.2f}%)")
 
-guess('Normal_Videos_924_x264_106910.png')
+guess(str(ROOT / 'assets' / 'samples' / 'Normal_Videos_924_x264_106910.png'))

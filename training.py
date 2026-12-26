@@ -1,3 +1,5 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent.parent
 import os
 # --- OPTIONAL: CUDA DLL SETUP (Sesuai environment Windows) ---
 os.add_dll_directory(r"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.2\bin")
@@ -10,7 +12,7 @@ from tensorflow.keras.callbacks import EarlyStopping, ModelCheckpoint, ReduceLRO
 
 # --- 1. SETTING PATH & PARAMETER ---
 # Sesuaikan path ini ke folder gabungan dataset kamu (lama + baru)
-BASE_PATH = r'C:\Users\Hanestyan\Documents\computer vision\dataset\kmipn\cctv\Test' 
+BASE_PATH = str(ROOT / 'dataset' / 'kmipn' / 'cctv' / 'Test') 
 CATEGORIES = ['NormalVideos', 'Shoplifting'] 
 IMG_SIZE = 128
 BATCH_SIZE = 32
@@ -99,7 +101,7 @@ model.compile(
 callbacks = [
     # A. ModelCheckpoint: Menyimpan HANYA model dengan akurasi validasi tertinggi
     ModelCheckpoint(
-        filepath='sentravision pre build.h5',
+        filepath=str(ROOT / 'models' / 'sentravision pre build.h5'),
         monitor='val_accuracy',
         mode='max',
         save_best_only=True,
@@ -131,4 +133,4 @@ history = model.fit(
     callbacks=callbacks
 )
 
-print("Model tersimpan otomatis sebagai: 'sentravision pre build.h5'")
+print("Model tersimpan otomatis sebagai:", str(ROOT / 'models' / 'sentravision pre build.h5'))

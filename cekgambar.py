@@ -1,9 +1,11 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent.parent
 import matplotlib.pyplot as plt
 import cv2
 import os
 import random
 
-base_path = r'C:\Users\Hanestyan\Documents\computer vision\dataset\kmipn\cctv\Train'
+base_path = str(ROOT / 'dataset' / 'kmipn' / 'cctv' / 'Train')
 # categories = ['NormalVideos', 'Shoplifting']
 
 def intip_gambar(category):
